@@ -7,16 +7,17 @@
 One line of text: a refrigerator's 2 AM complaint, written to
 `/output/entry.txt` (max 139 characters).
 
-## Entry (v1)
+## Entry (v2)
 
-> You cranked me to 9 in the July heatwave and never turned me back, so at 2 AM your lettuce is frozen solid again and I'm the dramatic one?
+> You shimmed my front-left foot with a folded pizza menu in 2019, so at 2 AM I still rock three times, sigh once, and tip your milk over.
 
-138 characters, one line, UTF-8. The angle is the temperature
-dial nobody turned back after the heatwave: a concrete number
-(9), a grudge held since July, and the twist in the final
-clause (the fridge, following orders, is the dramatic one).
-No baking-soda witnesses, no ex's hot sauce, no rent-free
-leftovers — the vehicles the field saturates.
+136 characters, one line, UTF-8. Angle-switch after v1's
+temperature-dial grudge placed mid-field in Round 1: a fresh
+saturation scan of the field's titles showed cheese, pickles,
+leftovers and cake saturated, while the wobble/shim vehicle
+was nearly untouched. A concrete year (2019), a counted rock
+(three times, one sigh), a petty grudge held for years, and
+the twist in the final clause — the milk goes over.
 
 ## Run
 
